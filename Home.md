@@ -9,7 +9,7 @@
   * https://github.com/ocornut/imgui
   * https://github.com/glfw/glfw
   * https://www.wxwidgets.org/
-* Sound : https://www.ambiera.com/irrklang/tutorials.html
+* Sound : 
 ## Game Type
 * Shooter 
 * exploring planets to enhance duck
