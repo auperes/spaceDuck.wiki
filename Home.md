@@ -5,10 +5,10 @@
 * language: C++
 * Compilator: clang
 * Moteur 3D: OpenGL
-* Gui : To analyse
+* Gui : 
   * https://github.com/ocornut/imgui
   * https://github.com/glfw/glfw
-  * https://www.wxwidgets.org/
+
 * Sound : 
   * https://www.openal.org/
 ## Game Type
