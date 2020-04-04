@@ -6,9 +6,9 @@
 * Compilator: clang
 * Moteur 3D: OpenGL
 * Gui : A analyser 
-** https://github.com/ocornut/imgui
-** https://github.com/glfw/glfw
-**https://www.wxwidgets.org/
+* * https://github.com/ocornut/imgui
+* * https://github.com/glfw/glfw
+* * https://www.wxwidgets.org/
 * Sound : https://www.ambiera.com/irrklang/tutorials.html
 ## Game Type
 * Shooter 
